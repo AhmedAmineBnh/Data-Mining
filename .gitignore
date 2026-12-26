@@ -1,0 +1,9 @@
+# Environnement Python et caches locaux
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+
+# Jeu de données téléchargé depuis l’UCI
+/data/default of credit card clients.xls
