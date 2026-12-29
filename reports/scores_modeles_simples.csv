@@ -1,0 +1,4 @@
+modele,rappel,precision,F1,ROC-AUC
+Régression logistique,0.6312,0.4502,0.5255,0.766
+KNN,0.6488,0.4201,0.5098,0.7629
+Arbre de décision,0.596,0.4779,0.5299,0.7719
