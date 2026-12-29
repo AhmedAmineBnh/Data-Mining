@@ -1,0 +1,11 @@
+modele,version,rappel,precision,F1,ROC-AUC
+Régression logistique,V0 base,0.2389,0.7055,0.3568,0.7243
+Régression logistique,V1 nettoyage,0.24,0.7062,0.3582,0.7251
+Régression logistique,V2 extrêmes,0.241,0.7048,0.359,0.7278
+Régression logistique,V3 nouvelles variables,0.3022,0.6443,0.4114,0.7648
+Régression logistique,V4 équilibrage,0.6312,0.4502,0.5255,0.766
+XGBoost,V0 base,0.3671,0.6801,0.4767,0.7845
+XGBoost,V1 nettoyage,0.3686,0.679,0.4777,0.7847
+XGBoost,V2 extrêmes,0.3661,0.6777,0.4753,0.7846
+XGBoost,V3 nouvelles variables,0.3635,0.6824,0.4741,0.7886
+XGBoost,V4 équilibrage,0.6508,0.4557,0.5361,0.7882

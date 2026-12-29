@@ -1,0 +1,13 @@
+{
+  "parametres": {
+    "subsample": 0.6,
+    "reg_lambda": 10,
+    "n_estimators": 300,
+    "min_child_weight": 20,
+    "max_depth": 5,
+    "learning_rate": 0.02,
+    "colsample_bytree": 0.6
+  },
+  "seuil": 0.36,
+  "rapport_de_cout": 5
+}
